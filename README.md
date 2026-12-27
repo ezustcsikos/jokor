@@ -49,9 +49,49 @@ A projekt mesterséges intelligenciával támogatott, önálló fejlesztés, ame
 
 ## Képernyőképek
 
-Az alkalmazás álló és fekvő elrendezésben, világos és sötét témával is használható.
+Valódi Android-képernyőképek a Jókor 2.1-es tesztverziójáról.
 
-<!-- Ide tölthetők fel a valódi képernyőképek: Android álló és fekvő nézet, valamint webes nézet. -->
+### Asztali információs központ – fekvő nézet
+
+![Jókor 2.1 fekvő nézet, teknősös motívumpár](screenshots/01-fekvo-teknosok.webp)
+
+### Megjelenés és személyre szabhatóság
+
+<table>
+  <tr>
+    <td align="center" width="33%"><b>Világos főképernyő</b></td>
+    <td align="center" width="33%"><b>Kék digitális téma</b></td>
+    <td align="center" width="33%"><b>Óramotívumok</b></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="screenshots/02-vilagos-fokepernyo.webp"><img src="screenshots/02-vilagos-fokepernyo.webp" alt="Világos főképernyő" width="240"></a></td>
+    <td align="center"><a href="screenshots/03-kek-digitalis-ora.webp"><img src="screenshots/03-kek-digitalis-ora.webp" alt="Kék digitális óra" width="240"></a></td>
+    <td align="center"><a href="screenshots/04-oramotivumok.webp"><img src="screenshots/04-oramotivumok.webp" alt="Óramotívumok választófelülete" width="240"></a></td>
+  </tr>
+</table>
+
+### Mindennapi funkciók
+
+<table>
+  <tr>
+    <td align="center" width="33%"><b>Aktuális időjárás</b></td>
+    <td align="center" width="33%"><b>7 napos előrejelzés</b></td>
+    <td align="center" width="33%"><b>Internetrádió</b></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="screenshots/05-aktualis-idojaras.webp"><img src="screenshots/05-aktualis-idojaras.webp" alt="Aktuális időjárás és grafikon" width="240"></a></td>
+    <td align="center"><a href="screenshots/06-het-napos-elorejelzes.webp"><img src="screenshots/06-het-napos-elorejelzes.webp" alt="Hét napos előrejelzés névnapokkal" width="240"></a></td>
+    <td align="center"><a href="screenshots/07-internetradio.webp"><img src="screenshots/07-internetradio.webp" alt="Internetrádió és elalvásidőzítő" width="240"></a></td>
+  </tr>
+</table>
+
+### Android-widgetek
+
+<p align="center">
+  <a href="screenshots/08-android-widgetek.webp"><img src="screenshots/08-android-widgetek.webp" width="350" alt="Jókor Android-widgetek előnézete"></a>
+</p>
+
+Az adatok és a megjelenítés a felvétel időpontját, a készülék beállításait és a választott témát tükrözik. A képekre kattintva azok teljes méretben is megnyithatók.
 
 ## Letöltés és telepítés
 
