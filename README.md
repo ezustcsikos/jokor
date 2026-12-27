@@ -154,7 +154,13 @@ Különösen értékes visszajelzés:
 - az érzékelő működése és az akkumulátor-fogyasztás;
 - a váratlan hibák és a további fejlesztési ötletek.
 
-**[Hibajelentés vagy fejlesztési ötlet beküldése – GitHub Issues](https://github.com/ezustcsikos/jokor/issues)**
+### 📝 Tesztelői kérdőív
+
+Segíts a Jókor továbbfejlesztésében!
+
+A kérdőív anonim módon, 3–5 perc alatt kitölthető.
+
+**[Tesztelői kérdőív kitöltése](https://docs.google.com/forms/d/e/1FAIpQLSc47BIp1wRm0tlVtBtt-U_USP0-pnSoPBum99Wb95cPpezP3w/viewform)**
 
 Hibajelentésnél lehetőleg add meg az alkalmazás verzióját, a készülék típusát, az operációs rendszer verzióját, a hiba körülményeit és a reprodukálás lépéseit. Képernyőképet csak személyes adatok nélkül csatolj.
 
