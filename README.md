@@ -201,6 +201,12 @@ Ez a GitHub-oldal a Jókor nyilvános kiadásainak, dokumentációjának és vis
 
 Köszönöm mindenkinek, aki teszteléssel, visszajelzéssel vagy ötletekkel támogatja a Jókor fejlődését.
 
+## 🔒 Adatvédelem
+
+A Jókor adatkezelésével, jogosultságaival és
+a személyes adatok kezelésével kapcsolatos információk:
+
+[Adatkezelési tájékoztató](ADATKEZELES.md)
 ---
 
 <div align="center">
