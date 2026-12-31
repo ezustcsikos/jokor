@@ -1,7 +1,7 @@
 # Jókor – Adatkezelési tájékoztató
 
-**1.1 – 2026. december 27. (adatkezelői adatokkal kiegészített tervezet)**  
-**Érintett verziók:** Jókor 2.1 (Android), webes 2.1-es tesztkiadás és a Jókor tesztelői visszajelző űrlap.
+**1.2 – 2026. december 31. (Apple-webes technikai kiegészítés; tervezet)**  
+**Érintett verziók:** Jókor 2.1 (Android), webes 2.1-es tesztkiadás és a Jókor tesztelői visszajelző űrlap. Az Apple-webes kiegészítés tájékoztató jellegű; a 2.1.1–2.2 új funkcióinak teljes adatvédelmi felülvizsgálata még szükséges.
 
 > Az adatkezelő nevét, e-mail-címét és a tesztelői visszajelzések megőrzési idejét a fejlesztő jóváhagyta. Közzététel előtt a szolgáltatói feltételeket, a naplózást és a még ellenőrzendő jogalapokat pontosítani kell.
 
@@ -41,6 +41,15 @@ Az opcionális magyar nyelvű felolvasás a készülék szövegfelolvasó motorj
 ### Naptár a webes változatban
 
 A webes alkalmazásban kézzel rögzített és naptárfájlból (.ics) importált események a böngésző helyi tárhelyén maradnak. Az import egyszeri művelet; a jelenlegi változatban nincs közvetlen Google-fiókos bejelentkezés vagy automatikus Google Naptár-szinkronizálás. A Google Naptár gomb a szolgáltató külön felületét nyitja meg.
+
+### iPhone és iPad – a webes változat
+
+Az iPhone és iPad felhasználók a Jókor webes változatát használhatják Safariban, illetve a főképernyőre helyezett webappként. Ez nem natív iOS/iPadOS alkalmazás. Az Android-specifikus jogosultságok az Apple-eszközökre nem vonatkoznak. A webes helymeghatározás a böngésző és a rendszer engedélybeállításaitól függ; a település kézzel is megadható.
+
+A webes naptár kézi bejegyzések és ICS-fájl importálásával működik; a Jókor nem olvassa közvetlenül az Apple rendszer-naptárát, és nincs élő iCloud- vagy Google Naptár-szinkron. A böngészős helyi tárolásra és külső szolgáltatásokra az előző bekezdések vonatkoznak. A főképernyős webapp és a Safari tárolója rendszertől függően eltérhet; a helyi adatok törlésének módja az adott rendszerverzió és böngésző beállításaitól függ.
+
+A felolvasási funkció a platformon elérhető beszédhangtól függ. A webapp nem garantálja az ébresztést vagy rádiólejátszást zárolt kijelzőn vagy felfüggesztett böngésző mellett.
+
 
 ### Internetrádió
 
